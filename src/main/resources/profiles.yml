@@ -1,0 +1,47 @@
+profiles:
+  combo:
+    enabled: true
+    display-name: Combo
+    knockback:
+      horizontal: 0.35
+      vertical: 0.155
+      sprint-multiplier: 1.12
+      air-multiplier: 1.00
+      friction: 0.98
+      randomization: false
+      random-fraction: 0.02
+      velocity-cap: 1.25
+      extra-combo: true
+      max-vertical: 0.24
+    combat:
+      attack-cooldown: false
+      cooldown-reduction: 0.45
+      shield-disabled: true
+      sweep-disabled: true
+      crit-modifier: 0.92
+      hit-delay: 0
+      no-damage-ticks: 2
+      modern-combat: true
+  practice:
+    enabled: false
+    display-name: Practice
+    knockback:
+      horizontal: 0.37
+      vertical: 0.145
+      sprint-multiplier: 1.10
+      air-multiplier: 1.00
+      friction: 0.99
+      randomization: false
+      random-fraction: 0.02
+      velocity-cap: 1.22
+      extra-combo: true
+      max-vertical: 0.23
+    combat:
+      attack-cooldown: false
+      cooldown-reduction: 0.55
+      shield-disabled: true
+      sweep-disabled: true
+      crit-modifier: 0.90
+      hit-delay: 0
+      no-damage-ticks: 2
+      modern-combat: true

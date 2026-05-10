@@ -1,0 +1,11 @@
+debug: false
+default-profile: combo
+use-world-settings: true
+worlds:
+  world:
+    profile: combo
+permissions:
+  reload: combocore.reload
+  profile: combocore.profile
+  admin: combocore.admin
+  testkb: combocore.testkb

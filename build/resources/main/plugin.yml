@@ -1,0 +1,28 @@
+name: ComboCore
+main: com.combocore.ComboCorePlugin
+version: 1.0.0
+api-version: 1.26
+author: ComboCore Team
+description: Smooth custom knockback and combo PvP for Paper and Purpur servers.
+commands:
+  combocore:
+    description: ComboCore command root.
+    usage: /<command> <reload|profile|info|testkb>
+    permission: combocore.admin
+    permission-message: '&cYou do not have permission to use ComboCore.'
+permissions:
+  combocore.admin:
+    description: Grants full ComboCore administration access.
+    default: op
+  combocore.reload:
+    description: Allows reloading ComboCore configuration.
+    default: op
+  combocore.profile:
+    description: Allows switching ComboCore profiles live.
+    default: op
+  combocore.testkb:
+    description: Allows running the ComboCore knockback test command.
+    default: op
+  combocore.debug:
+    description: Allows using debug features for ComboCore.
+    default: op

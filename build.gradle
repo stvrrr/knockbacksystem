@@ -1,0 +1,50 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = 'com.combocore'
+version = '1.0.0'
+description = 'ComboCore: Smooth combo PvP and configurable knockback for Paper 1.26.1.2+'
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(25))
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'papermc'
+        url = 'https://repo.papermc.io/repository/maven-public/'
+    }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:26.1.2.build.61-stable'
+}
+
+java {
+    withJavadocJar()
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+}
+
+tasks.named('shadowJar') {
+    archiveBaseName.set('ComboCore')
+    archiveClassifier.set('')
+    archiveVersion.set('${version}')
+    mergeServiceFiles()
+    manifest {
+        attributes('Implementation-Title': 'ComboCore', 'Implementation-Version': version)
+    }
+}
+
+tasks.build {
+    dependsOn tasks.shadowJar
+}
