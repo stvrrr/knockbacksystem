@@ -30,6 +30,12 @@ com.combocore
 
 ## Build and install
 
+### Option 0: Use the ready-made jar (no Gradle required)
+
+1. Download `dist/ComboCore-1.0.0.jar` directly from this repository.
+2. Place it into your server `plugins/` folder.
+3. Start or restart your Paper/Purpur server.
+
 ### Option 1: Build with system Gradle
 
 1. Open a terminal in the project root.
